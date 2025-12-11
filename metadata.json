@@ -1,0 +1,5 @@
+{
+  "name": "QA Ticket Translator",
+  "description": "A professional tool to batch translate customer support ticket descriptions from Excel or CSV files into Korean using Gemini AI.",
+  "requestFramePermissions": []
+}
